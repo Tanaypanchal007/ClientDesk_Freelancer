@@ -165,7 +165,6 @@ const deleteProject = async (req, res) => {
     }
 };
 
-
 const updateProject = async (req, res) => {
     try {
         const userId = req.user.id;
